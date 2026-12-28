@@ -1,0 +1,32 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-gateways",
+  "name": "dctitbkash",
+  "license": "proprietary",
+  "category": "payments",
+  "description": {
+    "name": "bKash",
+    "tagline": "Accept bKash payments in Bangladesh via Tokenized Checkout.",
+    "long": "bKash is the largest mobile financial service in Bangladesh. This module integrates bKash Tokenized Checkout, supporting both the current V2 and legacy v1.2.0-beta API generations with automatic detection. Customers pay by redirect on bKash's secure page — no card data touches your server. Includes refunds, auth & capture, saved-wallet agreements, a visible convenience fee line item, and background reconciliation so a payment is never lost if the customer closes their browser mid-redirect.",
+    "features": [
+      "Supports both bKash API generations, detected automatically per merchant",
+      "Redirect checkout — no JavaScript SDK, works on every mobile browser",
+      "Full and partial refunds from the WHMCS admin area",
+      "Saved wallets: returning customers pay with only their PIN",
+      "Convenience fee added as a visible invoice line item, removed if the customer switches gateway",
+      "Background reconciliation so completed payments are never lost",
+      "Bangla and English customer-facing error messages"
+    ]
+  },
+  "support": {
+    "homepage": "",
+    "docs_url": "",
+    "learn_more": "https:\/\/developer.bka.sh\/docs\/tokenized-checkout-overview"
+  },
+  "authors": [
+    {
+      "name": "DCT IT",
+      "homepage": ""
+    }
+  ]
+}
