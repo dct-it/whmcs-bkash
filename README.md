@@ -259,4 +259,4 @@ Utilities ▸ Logs ▸ Module Log with credentials redacted.
 
 ## Licence
 
-There is no open source licence yet. All rights reserved by DCT IT.
+[MIT](LICENSE)
